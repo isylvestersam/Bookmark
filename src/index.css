@@ -1,0 +1,45 @@
+@import url(https://fonts.googleapis.com/css?family=Rubik:300,regular,500,600,700,800,900,300italic,italic,500italic,600italic,700italic,800italic,900italic);
+@import "tailwindcss";
+
+
+
+@layer base {
+  html {
+    font-family: 'Rubik', sans-serif;
+  }
+}
+
+.navLinks a {
+  @apply hover:text-[#FB5859]
+}
+
+.headers {
+  @apply text-3xl xl:text-4xl font-medium
+}
+
+.paragraph {
+  @apply text-[#84858A]
+}
+
+button {
+  @apply hover:cursor-pointer
+}
+
+.animate {
+  @apply duration-200 ease-in-out transition-all
+}
+
+.active {
+  @apply block
+}
+
+.inactive {
+  @apply opacity-0
+}
+
+@theme {
+  --shadow-soft: 0 4px 12px rgba(0, 0, 0, 0.08);
+  --shadow-card: 0 6px 20px rgba(0, 0, 0, 0.17);
+  --shadow-glow: 0 0 20px rgba(76, 96, 209, 0.4);
+  --shadow-deep: 0 8px 30px rgba(0, 0, 0, 0.25);
+}
