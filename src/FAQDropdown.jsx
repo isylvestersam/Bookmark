@@ -33,7 +33,7 @@ const dropDownInfo = [
         className='flex justify-between w-full py-4 group'
         onClick={() => toggleDropDown(index)}
         >
-          <h3 className='group-hover:text-red-500 animate' > { item.question } </h3>
+          <h3 className='group-hover:text-red-500 animate text-left' > { item.question } </h3>
           <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" strokeWidth={2} className={
             `size-6 transition-all duration-500 ${
               openIndex === index 
@@ -45,12 +45,12 @@ const dropDownInfo = [
           </svg>
         </button>
 
-        <div className={`overflow-hidden transition-all duration-500 ease-in-out ${
+        <div className={`flex overflow-hidden transition-all duration-500 ease-in-out ${
           openIndex === index 
           ? 'max-h-40 opacity-100 mt-3'
           :'max-h-0 opacity-0'
         }`}>
-          <p className='paragraph mt-2 mb-5'> { item.answer } </p>
+          <p className='paragraph mt-2 mb-5 mr-auto'> { item.answer } </p>
         </div>
         <div className="flex w-full border-b border-b-gray-300 h-px" ></div>
       </div>
